@@ -1,0 +1,160 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  align-items: center;
+}
+
+.app-header h1 {
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.app-header p {
+  color: #7f8c8d;
+}
+
+.main-content {
+  width: 100%;
+  max-width: 600px;
+  margin-top: 2rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Image Upload */
+.upload-box {
+  border: 2px dashed #cbd5e0;
+  border-radius: 8px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  background: #f8fafc;
+}
+
+.image-preview {
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.placeholder {
+  color: #a0aec0;
+  margin-bottom: 1rem;
+}
+
+.upload-btn {
+  background-color: #4299e1;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.upload-btn:hover {
+  background-color: #3182ce;
+}
+
+.analyze-btn {
+  background-color: #48bb78;
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+.analyze-btn:disabled {
+  background-color: #cbd5e0;
+  cursor: not-allowed;
+}
+
+.analyze-btn:hover:not(:disabled) {
+  background-color: #38a169;
+}
+
+/* Results */
+.result-card {
+  margin-top: 2rem;
+  text-align: left;
+  background: #f7fafc;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.label {
+  color: #4a5568;
+}
+
+.value {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+/* Recommendation */
+.recommendation-box {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: 6px;
+  text-align: left;
+}
+
+.recommendation-box.error {
+  background-color: #fff5f5;
+  border-left: 4px solid #f56565;
+  color: #c53030;
+}
+
+.recommendation-box.warning {
+  background-color: #fffaf0;
+  border-left: 4px solid #ed8936;
+  color: #c05621;
+}
+
+.recommendation-box.success {
+  background-color: #f0fff4;
+  border-left: 4px solid #48bb78;
+  color: #2f855a;
+}
+
+.recommendation-box h4 {
+  margin: 0 0 0.5rem 0;
+}
+
+.error-message {
+  color: red;
+  margin-top: 1rem;
+}
+
+.app-footer {
+  margin-top: auto;
+  padding: 2rem;
+  font-size: 0.8rem;
+  color: #a0aec0;
+}
